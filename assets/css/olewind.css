@@ -685,6 +685,52 @@ body {
 	cursor: pointer;
 }
 
+/* =========================
+   Forms
+   ========================= */
+input,
+textarea {
+	box-sizing: border-box;
+	width: 100%;
+	padding: 0.75rem 1rem;
+	border: 1px solid #bfc5c9;
+	border-radius: 0.5rem;
+	font: inherit;
+	background: #ffffff;
+	color: #2b2b2b;
+}
+
+input:focus,
+textarea:focus {
+	outline: 3px solid #d9dee2;
+	border-color: #4f6f8a;
+}
+
+button {
+	box-sizing: border-box;
+	width: 100%;
+	padding: 0.75rem 1rem;
+	border: 0;
+	border-radius: 0.5rem;
+	font: inherit;
+	font-weight: 700;
+	background: #556b2f;
+	color: #ffffff;
+	cursor: pointer;
+}
+
+button:hover {
+	background: #4f6f8a;
+}
+
+button:focus {
+	outline: 3px solid #d9dee2;
+}
+
+label {
+	font-weight: 600;
+}
+
 @media (min-width: 768px) {
 	.md-hidden {
 		display: none;
