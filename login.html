@@ -10,13 +10,40 @@
 	</head>
 
 	<body ow="bg-off-white text-charcoal min-h-screen">
-		<main ow="max-w-hero mx-auto px-4 py-8">
-			<a href="./index.html">Back home</a>
+		<main ow="min-h-screen flex items-center justify-center bg-off-white px-4">
+			<section ow="bg-white border rounded-xl p-8 w-full max-w-md">
+				<a href="./index.html" ow="inline-block mb-4 text-dusty-blue underline"> Back home </a>
 
-			<section ow="bg-white border rounded-xl p-8 mt-4">
-				<h1 ow="text-3xl font-bold mb-4">Login</h1>
-				<p>This page is ready.</p>
+				<h1 ow="text-3xl font-bold mb-6">Login</h1>
+
+				<form id="loginForm" ow="flex flex-col gap-4">
+					<label ow="flex flex-col gap-2 text-small font-medium">
+						Email
+						<input name="email" type="email" required ow="border rounded-lg px-4 py-2 w-full" />
+					</label>
+
+					<label ow="flex flex-col gap-2 text-small font-medium">
+						Password
+						<input
+							name="password"
+							type="password"
+							required
+							ow="border rounded-lg px-4 py-2 w-full"
+						/>
+					</label>
+
+					<button
+						type="submit"
+						ow="bg-olive text-white rounded-lg py-2 font-bold cursor-pointer hover:bg-dusty-blue"
+					>
+						Login
+					</button>
+
+					<p id="message" aria-live="polite" ow="text-small text-dusty-blue"></p>
+				</form>
 			</section>
 		</main>
+
+		<script type="module" src="./assets/js/login.js"></script>
 	</body>
 </html>

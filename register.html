@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Register | OleSpace</title>
+
+		<link rel="stylesheet" href="./assets/css/olewind.css" />
+		<script src="./assets/js/olewind.js" defer></script>
+	</head>
+
+	<body ow="bg-off-white text-charcoal min-h-screen">
+		<main ow="min-h-screen flex items-center justify-center bg-off-white px-4">
+			<section ow="bg-white border rounded-xl p-8 w-full max-w-md">
+				<a href="./index.html" ow="inline-block mb-4 text-dusty-blue underline"> Back home </a>
+
+				<h1 ow="text-3xl font-bold mb-6">Register</h1>
+
+				<form id="registerForm" ow="flex flex-col gap-4">
+					<label ow="flex flex-col gap-2 text-small font-medium">
+						Username
+						<input name="name" type="text" required ow="border rounded-lg px-4 py-2 w-full" />
+					</label>
+
+					<label ow="flex flex-col gap-2 text-small font-medium">
+						Email
+						<input name="email" type="email" required ow="border rounded-lg px-4 py-2 w-full" />
+					</label>
+
+					<label ow="flex flex-col gap-2 text-small font-medium">
+						Password
+						<input
+							name="password"
+							type="password"
+							minlength="8"
+							required
+							ow="border rounded-lg px-4 py-2 w-full"
+						/>
+					</label>
+
+					<button
+						type="submit"
+						ow="bg-olive text-white rounded-lg py-2 font-bold cursor-pointer hover:bg-dusty-blue"
+					>
+						Register
+					</button>
+
+					<p id="message" aria-live="polite" ow="text-small text-dusty-blue"></p>
+				</form>
+			</section>
+		</main>
+
+		<script type="module" src="./assets/js/register.js"></script>
+
+		<script type="module" src="./assets/js/register.js"></script>
+
+		<script type="module" src="./assets/js/login.js"></script>
+	</body>
+</html>
